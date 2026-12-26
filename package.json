@@ -1,10 +1,11 @@
 {
   "name": "lawinserver",
-  "version": "1.0.0",
-  "description": "A fortnite backend which supports both BR and STW for every single fortnite build.",
+  "version": "1.1.0",
+  "description": "LawinServer with optional Discord administration and gameserver bot bridge",
   "main": "index.js",
   "dependencies": {
     "axios": "1.22.0",
+    "discord.js": "^14.21.0",
     "express": "4.22.3",
     "ini": "7.0.0",
     "uuid": "11.1.1",
@@ -14,18 +15,14 @@
   },
   "scripts": {
     "start": "node index.js",
+    "start:discord": "node src/discord/bot.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/Lawin0129/LawinServer.git"
   },
-  "keywords": [
-    "fortnite",
-    "backend",
-    "node",
-    "server"
-  ],
+  "keywords": ["fortnite", "backend", "node", "server", "discord"],
   "author": "Lawin0129",
   "license": "GPL-3.0",
   "bugs": {
