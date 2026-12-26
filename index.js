@@ -1,3 +1,4 @@
+require("dotenv").config();
 const Express = require("express");
 const express = Express();
 const fs = require("fs");
